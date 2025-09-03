@@ -1,0 +1,49 @@
+name: getcar
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # iOS style icons
+  cupertino_icons: ^1.0.8
+
+  # WebView
+  webview_flutter: ^4.13.0
+
+  # Pull to refresh
+  pull_to_refresh: ^2.0.0
+
+  # Connectivity & internet check
+  connectivity_plus: ^4.0.2
+  internet_connection_checker: ^1.0.0+1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  flutter_launcher_icons: ^0.14.4
+
+
+# App launcher icon configuration
+flutter_icons:
+  android: true
+  ios: true
+  image_path: "assets/icon/transparent_getcar.png"
+  android_label: "CarLove"
+  ios_label: "CarLove"
+
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/icon/
+    - assets/icon/home_logo.png
+    - assets/backgroud_splash.png
